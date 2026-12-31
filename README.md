@@ -1,5 +1,8 @@
 # csvpeek
 
+[![Tests](https://github.com/mifeixue/csvpeek/actions/workflows/tests.yml/badge.svg)](https://github.com/mifeixue/csvpeek/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 `csvpeek` is a tiny, dependency-free command-line tool for taking a quick look at
 a CSV file before writing an import script or opening a spreadsheet.
 
@@ -17,8 +20,23 @@ values.
 
 ## Requirements
 
-- Python 3.10 or newer
+- Python 3.9 or newer
 - No third-party packages
+
+## Installation
+
+Install the command from a local checkout:
+
+```bash
+python3 -m pip install .
+csvpeek people.csv
+```
+
+Or run it directly without installing:
+
+```bash
+python3 csvpeek.py people.csv
+```
 
 ## Usage
 
